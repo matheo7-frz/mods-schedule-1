@@ -1,4 +1,3 @@
 # fichier | version | sha256 | nouveautés   (écrit par publier.py)
-Mods/Minefy.dll|1.3.0|2f1516fecdca8a4d5eae0d3ca911c45857fc4d46772cbb668d4584ad4d4da27c|comme Spotify, et mode Pour toi
-Mods/Salade.dll|1.2.0|c619170cad248148e2c9a1c16abaf2716768bae46cbaeb0d9c63165092964612|la poste et le livreur Momo
+Mods/Minefy.dll|1.4.0|a414def9382eb21dad1428bfeff569de15078da68469f4180844698d3ff643aa|choisir les images dans le jeu
 Plugins/MisesAJour.dll|1.0.0|848b87c7cacfd262606b5405f85715d791963d6be9a64176b18404566ae9c855|mises à jour automatiques
